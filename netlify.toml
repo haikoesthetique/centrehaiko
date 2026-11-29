@@ -2,6 +2,7 @@
 # (les redirections et en-têtes sont dans site/_redirects et site/_headers)
 [build]
   publish = "site"
-  command = ""
+  # Remet la pop-up « Diagnostic offert » à chaque publication (voir _popup/)
+  command = "python3 _popup/ajouter_popup.py site"
   # Toujours publier à chaque envoi sur GitHub (ne jamais annuler le déploiement)
   ignore = "exit 1"

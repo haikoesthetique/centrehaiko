@@ -7,6 +7,11 @@ Site du Centre Haïko, publié automatiquement par Netlify à chaque envoi sur l
   - `articles/` : une source par article publié par l'outil.
   - `generer_blog.py` : crée la page de l'article, l'ajoute au blog (`blog.html`) et au `sitemap.xml`.
 
+- `_popup/` : la pop-up « Diagnostic de peau offert ». Netlify la remet automatiquement sur toutes les
+  pages (sauf `noel-infinity-core.html`) à chaque publication, même après un nouvel export Claude Design.
+  Pour changer l'image : remplacer `_popup/popup-diagnostic-peau-offert.webp` (même nom).
+  Pour arrêter la pop-up : dans `_popup/ajouter_popup.py`, mettre `ACTIVE = False`.
+
 ## Mettre à jour le design du site
 
 1. Exporter le nouveau site depuis Claude Design.
