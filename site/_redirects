@@ -1,0 +1,53 @@
+# Netlify _redirects – Centre Haïko
+# 1) Anciennes pages Wix supprimées (301)
+/ateliers-marseille  /  301
+/inquiry-services-page  /  301
+/haiko-club  /  301
+/privacy-policy  /politique-de-confidentialite  301
+/massage-ayurvedique-marseille  /massage-bien-etre-marseille  301
+/chi-nei-tsang-marseille  /flat-stomach-marseille  301
+/post/chi-nei-tsang-pourquoi-le-massage-du-ventre-peut-transformer-digestion-stress-et-énergie  /flat-stomach-marseille  301
+/post/chi-nei-tsang-pourquoi-le-massage-du-ventre-peut-transformer-digestion-stress-et-%C3%A9nergie  /flat-stomach-marseille  301
+/formation-drainage-lymphatique-marseille  https://haiko-academy.com/formation-drainage-bresilien-marseille  301
+# 2) Anciens sitemaps et pages techniques Wix
+/pages-sitemap.xml  /sitemap.xml  301
+/blog-posts-sitemap.xml  /sitemap.xml  301
+/blog-categories-sitemap.xml  /sitemap.xml  301
+/blog/categories/*  /blog  301
+/blog/tags/*  /blog  301
+/blog/page/*  /blog  301
+/blog/hashtags/*  /blog  301
+# 3) Adresses d'articles avec accents (servies à l'adresse exacte)
+/post/peau-sensible-et-réactive-erreurs-courantes-en-institut-et-à-la-maison  /post/peau-sensible-et-r-active-erreurs-courantes-en-institut-et---la-maison.html  200
+/post/peau-sensible-et-r%C3%A9active-erreurs-courantes-en-institut-et-%C3%A0-la-maison  /post/peau-sensible-et-r-active-erreurs-courantes-en-institut-et---la-maison.html  200
+/post/peau-sensible-et-r-active-erreurs-courantes-en-institut-et---la-maison  /post/peau-sensible-et-r%C3%A9active-erreurs-courantes-en-institut-et-%C3%A0-la-maison  301
+/post/formation-madérothérapie-devenez-expert-à-marseille  /post/formation-mad-roth-rapie-devenez-expert---marseille.html  200
+/post/formation-mad%C3%A9roth%C3%A9rapie-devenez-expert-%C3%A0-marseille  /post/formation-mad-roth-rapie-devenez-expert---marseille.html  200
+/post/formation-mad-roth-rapie-devenez-expert---marseille  /post/formation-mad%C3%A9roth%C3%A9rapie-devenez-expert-%C3%A0-marseille  301
+/post/soin-visage-coréen-à-marseille-le-secret-d-une-peau-éclatante-et-lumineuse  /post/soin-visage-cor-en---marseille-le-secret-d-une-peau--clatante-et-lumineuse.html  200
+/post/soin-visage-cor%C3%A9en-%C3%A0-marseille-le-secret-d-une-peau-%C3%A9clatante-et-lumineuse  /post/soin-visage-cor-en---marseille-le-secret-d-une-peau--clatante-et-lumineuse.html  200
+/post/soin-visage-cor-en---marseille-le-secret-d-une-peau--clatante-et-lumineuse  /post/soin-visage-cor%C3%A9en-%C3%A0-marseille-le-secret-d-une-peau-%C3%A9clatante-et-lumineuse  301
+/post/peeling-à-marseille-révélez-l-éclat-naturel-de-votre-peau  /post/peeling---marseille-r-v-lez-l--clat-naturel-de-votre-peau.html  200
+/post/peeling-%C3%A0-marseille-r%C3%A9v%C3%A9lez-l-%C3%A9clat-naturel-de-votre-peau  /post/peeling---marseille-r-v-lez-l--clat-naturel-de-votre-peau.html  200
+/post/peeling---marseille-r-v-lez-l--clat-naturel-de-votre-peau  /post/peeling-%C3%A0-marseille-r%C3%A9v%C3%A9lez-l-%C3%A9clat-naturel-de-votre-peau  301
+/post/drainage-lymphatique-à-marseille-bienfaits-et-techniques-expertes  /post/drainage-lymphatique---marseille-bienfaits-et-techniques-expertes.html  200
+/post/drainage-lymphatique-%C3%A0-marseille-bienfaits-et-techniques-expertes  /post/drainage-lymphatique---marseille-bienfaits-et-techniques-expertes.html  200
+/post/drainage-lymphatique---marseille-bienfaits-et-techniques-expertes  /post/drainage-lymphatique-%C3%A0-marseille-bienfaits-et-techniques-expertes  301
+/post/drainage-lymphatique-ou-madérothérapie-que-choisir  /post/drainage-lymphatique-ou-mad-roth-rapie-que-choisir.html  200
+/post/drainage-lymphatique-ou-mad%C3%A9roth%C3%A9rapie-que-choisir  /post/drainage-lymphatique-ou-mad-roth-rapie-que-choisir.html  200
+/post/drainage-lymphatique-ou-mad-roth-rapie-que-choisir  /post/drainage-lymphatique-ou-mad%C3%A9roth%C3%A9rapie-que-choisir  301
+/post/quel-soin-choisir-pour-une-peau-terne-à-marseille  /post/quel-soin-choisir-pour-une-peau-terne---marseille.html  200
+/post/quel-soin-choisir-pour-une-peau-terne-%C3%A0-marseille  /post/quel-soin-choisir-pour-une-peau-terne---marseille.html  200
+/post/quel-soin-choisir-pour-une-peau-terne---marseille  /post/quel-soin-choisir-pour-une-peau-terne-%C3%A0-marseille  301
+/post/cryolipolyse-à-marseille-la-solution-non-invasive-pour-éliminer-les-graisses-localisées  /post/cryolipolyse---marseille-la-solution-non-invasive-pour--liminer-les-graisses-localis-es.html  200
+/post/cryolipolyse-%C3%A0-marseille-la-solution-non-invasive-pour-%C3%A9liminer-les-graisses-localis%C3%A9es  /post/cryolipolyse---marseille-la-solution-non-invasive-pour--liminer-les-graisses-localis-es.html  200
+/post/cryolipolyse---marseille-la-solution-non-invasive-pour--liminer-les-graisses-localis-es  /post/cryolipolyse-%C3%A0-marseille-la-solution-non-invasive-pour-%C3%A9liminer-les-graisses-localis%C3%A9es  301
+/post/comment-préparer-sa-peau-avant-un-événement-à-marseille-le-guide-complet  /post/comment-pr-parer-sa-peau-avant-un--v-nement---marseille-le-guide-complet.html  200
+/post/comment-pr%C3%A9parer-sa-peau-avant-un-%C3%A9v%C3%A9nement-%C3%A0-marseille-le-guide-complet  /post/comment-pr-parer-sa-peau-avant-un--v-nement---marseille-le-guide-complet.html  200
+/post/comment-pr-parer-sa-peau-avant-un--v-nement---marseille-le-guide-complet  /post/comment-pr%C3%A9parer-sa-peau-avant-un-%C3%A9v%C3%A9nement-%C3%A0-marseille-le-guide-complet  301
+/post/formation-drainage-lymphatique-à-marseille-guide-complet-2026  /post/formation-drainage-lymphatique---marseille-guide-complet-2026.html  200
+/post/formation-drainage-lymphatique-%C3%A0-marseille-guide-complet-2026  /post/formation-drainage-lymphatique---marseille-guide-complet-2026.html  200
+/post/formation-drainage-lymphatique---marseille-guide-complet-2026  /post/formation-drainage-lymphatique-%C3%A0-marseille-guide-complet-2026  301
+/post/korean-glass-skin-comment-obtenir-un-peau-effet-verre-inspirée-de-la-skincare-coréenne  /post/korean-glass-skin-comment-obtenir-un-peau-effet-verre-inspir-e-de-la-skincare-cor-enne.html  200
+/post/korean-glass-skin-comment-obtenir-un-peau-effet-verre-inspir%C3%A9e-de-la-skincare-cor%C3%A9enne  /post/korean-glass-skin-comment-obtenir-un-peau-effet-verre-inspir-e-de-la-skincare-cor-enne.html  200
+/post/korean-glass-skin-comment-obtenir-un-peau-effet-verre-inspir-e-de-la-skincare-cor-enne  /post/korean-glass-skin-comment-obtenir-un-peau-effet-verre-inspir%C3%A9e-de-la-skincare-cor%C3%A9enne  301
