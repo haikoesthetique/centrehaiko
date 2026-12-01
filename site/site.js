@@ -29,6 +29,7 @@
         btns.forEach(function(x){ var on=x===b; x.style.background=on?'#000aff':'#ffffff'; x.style.color=on?'#fffcf1':'#000'; });
         items.forEach(function(it){ var c=it.getAttribute('data-cat'); var vis=isBlog?(f==='Tous les articles'||c===f):(c===f); it.style.display=vis?'flex':'none'; });
       }); });
+      if(!isBlog){ var start=document.querySelector('button[data-filter="Visage"]'); if(start) start.click(); }
     }
   });
 })();
